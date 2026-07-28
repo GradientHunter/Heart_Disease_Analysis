@@ -1,4 +1,4 @@
-# Heart Disease Analysis — Pandas Data Analysis (Module 7)
+# Heart Disease Analysis — Pandas Data Analysis 
 
 A Jupyter notebook exercise that uses **pandas** to explore, clean, and filter the
 [Heart Disease Dataset](https://www.kaggle.com/datasets/johnsmith88/heart-disease-dataset?select=heart.csv)
